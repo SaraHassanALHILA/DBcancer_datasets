@@ -57,7 +57,7 @@ function Analysis() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/predict",
+        "https://cancerai-backend-5mp9.onrender.com/predict",
         {
           method: "POST",
           headers: {
@@ -92,7 +92,7 @@ function Analysis() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:5000/classify",
+        "https://cancerai-backend-5mp9.onrender.com/classify",
         {
           method: "POST",
           headers: {
