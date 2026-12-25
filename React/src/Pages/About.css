@@ -1,0 +1,89 @@
+
+.about-page {
+  color: #173b57;
+  font-family: Arial, sans-serif;
+}
+
+.about-hero {
+  background: #f3f9fa;
+  text-align: center;
+  padding: 75px 10%;
+}
+
+.about-hero > p:first-child {
+  color: #159d98;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.about-hero h1 {
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.about-hero h1 span {
+  color: #159d98;
+}
+
+.about-hero h3 {
+  font-size: 20px;
+  color: #637785;
+}
+
+.about-intro {
+  max-width: 700px;
+  margin: 25px auto;
+  line-height: 1.8;
+  color: #637785;
+}
+
+.about-content {
+  display: flex;
+  gap: 30px;
+  padding: 60px 8%;
+}
+
+.about-box {
+  flex: 1;
+  padding: 30px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+
+.about-box h2 {
+  color: #159d98;
+}
+
+.about-box p {
+  line-height: 1.8;
+  color: #637785;
+}
+
+.technology {
+  text-align: center;
+  padding: 30px 8% 60px;
+}
+
+.tech-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.tech-list span {
+  background: #e4f4f2;
+  color: #159d98;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.about-warning {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+  font-size: 13px;
+}
